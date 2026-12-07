@@ -10,7 +10,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/ec2 v1.351.0
 	github.com/aws/aws-sdk-go-v2/service/eks v1.106.0
 	github.com/aws/aws-sdk-go-v2/service/lambda v1.118.3
-	github.com/aws/aws-sdk-go-v2/service/rds v1.135.0
+	github.com/aws/aws-sdk-go-v2/service/rds v1.136.0
 	github.com/aws/aws-sdk-go-v2/service/sts v1.53.2
 	github.com/aws/smithy-go v1.28.13
 	github.com/chanzuckerberg/go-misc/ver v0.0.0-20250214152455-5250f5e0b581
@@ -93,7 +93,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.15 // indirect
 	github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.15 // indirect
 	github.com/aws/aws-sdk-go-v2/service/acm v1.53.1
-	github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.14 // indirect
+	github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.15 // indirect
 	github.com/aws/aws-sdk-go-v2/service/sso v1.39.7 // indirect
 	github.com/aws/aws-sdk-go-v2/service/ssooidc v1.44.7 // indirect
 	github.com/blang/semver v3.5.1+incompatible // indirect
