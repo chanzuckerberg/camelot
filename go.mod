@@ -9,7 +9,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/credentials v1.21.11
 	github.com/aws/aws-sdk-go-v2/service/acm v1.56.1
 	github.com/aws/aws-sdk-go-v2/service/ec2 v1.355.0
-	github.com/aws/aws-sdk-go-v2/service/eks v1.107.1
+	github.com/aws/aws-sdk-go-v2/service/eks v1.108.2
 	github.com/aws/aws-sdk-go-v2/service/lambda v1.120.1
 	github.com/aws/aws-sdk-go-v2/service/rds v1.138.0
 	github.com/aws/aws-sdk-go-v2/service/sts v1.56.1
