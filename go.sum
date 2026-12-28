@@ -32,8 +32,8 @@ github.com/asaskevich/govalidator v0.0.0-20230301143203-a9d515a09cc2 h1:DklsrG3d
 github.com/asaskevich/govalidator v0.0.0-20230301143203-a9d515a09cc2/go.mod h1:WaHUgvxTVq04UNunO+XhnAqY/wQc+bxr74GqbsZ/Jqw=
 github.com/aws/aws-sdk-go-v2 v1.51.2 h1:qctFgj+9zkrTcCOqHm5ZlrXToyVXLPUYF2uFSO4ZGfY=
 github.com/aws/aws-sdk-go-v2 v1.51.2/go.mod h1:w2QxbADxvPZZyTa2RUgI+/pPbAHdp6q9fi5tDcNVIEE=
-github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.8.1 h1:mmd32a7nah/qXbBpjuq2HLo1laukD5AM5aYNc46up+c=
-github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.8.1/go.mod h1:OiNxu4iPRjZCo1zinZuTbLZgErcwDkza1hm7Yio48Tg=
+github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.8.2 h1:bv5wiQvwL27c/gdQIVi7XKQdX/Vc2XPJvlX468e9LAQ=
+github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.8.2/go.mod h1:asxTmNNc13MmnvjaIH2p66WFDnYNpYTgvIyvvVE28b4=
 github.com/aws/aws-sdk-go-v2/config v1.34.2 h1:1yEq/5Sxn8HRQVPgi6Vv/JrwCBnT7nzE0k+Khg7JlRw=
 github.com/aws/aws-sdk-go-v2/config v1.34.2/go.mod h1:1E/YmvWrK1iKwe3Yrdt7wp/Br3hUpuUPq9LyrlWXD4k=
 github.com/aws/aws-sdk-go-v2/credentials v1.22.3 h1:KnMBTPEUFUvHN7M+U82Xtd1a0wk4lVhVGU7UGtW9/8I=
@@ -56,8 +56,8 @@ github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.32 h1:Uzg9h+
 github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.32/go.mod h1:IWECmFyVO7hKQCCAFyymmu/SfupMcybqaLPgAHnGeY8=
 github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.20 h1:7ya0SOTn3Tj5KX48/3DQt+brRLn1zPwPmwXF2wZ+sNM=
 github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.20/go.mod h1:4+JapOiTvYoBtJDnrPU/mQQZ8D/5udc5Ck5d+3VkimE=
-github.com/aws/aws-sdk-go-v2/service/lambda v1.122.1 h1:iJ/u//HfZ1hS/5XvH0rIsZNA3i59ahZiyyvHd1A0obc=
-github.com/aws/aws-sdk-go-v2/service/lambda v1.122.1/go.mod h1:nHn35Veuwnx2Z4G979vaF/4223fJvXTrSjA8bYzLJt4=
+github.com/aws/aws-sdk-go-v2/service/lambda v1.122.2 h1:Fi7mVxZ0D50ZxaG4k6S8YgSZBvI6a3frawY+A6nVOaI=
+github.com/aws/aws-sdk-go-v2/service/lambda v1.122.2/go.mod h1:78xJw4QkyJPeWkWVvkmtPbWtTJOD4zySYY7pMgTeyNs=
 github.com/aws/aws-sdk-go-v2/service/rds v1.139.2 h1:/5RraYKOYVaabgAJFdy0jAEYM9lEO3ORT7i9z1nV2co=
 github.com/aws/aws-sdk-go-v2/service/rds v1.139.2/go.mod h1:0AFSQH0XjfAI8fLQrDf9SRz6LN+JfseihHJWM8kE5PY=
 github.com/aws/aws-sdk-go-v2/service/signin v1.16.3 h1:PwunE6c0xpqNpiHMpg+WtTXXQIbFJspB0yrSV+HbX64=
