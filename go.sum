@@ -58,8 +58,8 @@ github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.21 h1:JJeP2kce
 github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.21/go.mod h1:I8cf1HPh/5YwP4ng0CXgRobUoHmOPCc3VqGyBZZJfps=
 github.com/aws/aws-sdk-go-v2/service/lambda v1.122.3 h1:xiHuPF0RuRlgSU/LhRe+JjstIQi1I1oeZyH4rxo+p3A=
 github.com/aws/aws-sdk-go-v2/service/lambda v1.122.3/go.mod h1:gJhzj3UwcDUOCLrwiwNMK1M5L0fkKycV8A9OTlZfxLE=
-github.com/aws/aws-sdk-go-v2/service/rds v1.139.2 h1:/5RraYKOYVaabgAJFdy0jAEYM9lEO3ORT7i9z1nV2co=
-github.com/aws/aws-sdk-go-v2/service/rds v1.139.2/go.mod h1:0AFSQH0XjfAI8fLQrDf9SRz6LN+JfseihHJWM8kE5PY=
+github.com/aws/aws-sdk-go-v2/service/rds v1.139.3 h1:Izg/UkoHEBs/80VoyWhNvtNFjMA/unPNpfPwraQtCKQ=
+github.com/aws/aws-sdk-go-v2/service/rds v1.139.3/go.mod h1:MAPZBoU6Rt8Y+Nc5t70VnrnhkJyqmh0eBvfamZBve5Y=
 github.com/aws/aws-sdk-go-v2/service/signin v1.16.4 h1:tQZBkvowPfQ5EExeEPznaD/flmfTZoygbKeIfnLp3lY=
 github.com/aws/aws-sdk-go-v2/service/signin v1.16.4/go.mod h1:fc6YeFDFoo3w2xzjsvhXvYhdm6wXK6iBFCJxtVk5lOc=
 github.com/aws/aws-sdk-go-v2/service/sso v1.41.4 h1:CxNE4My1lbUV1Y36hwAPxVfv7hYsf2hrUrI59NYGz7E=
